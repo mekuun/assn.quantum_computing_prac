@@ -1,0 +1,9 @@
+.DS_Store
+*.o
+*.out
+*.err
+*.log
+build/
+cmake-build-*/
+.idea/
+.vscode/
